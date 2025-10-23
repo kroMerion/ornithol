@@ -1,0 +1,25 @@
+{
+    "name": "Justin Barr",
+    "age": 42,
+    "address": {
+        "street": "Rose Passage",
+        "city": "Camachoport",
+        "state": "New York",
+        "zip": "55621"
+    },
+    "contact": {
+        "phone": "(785)907-5242",
+        "servicePhone": "800115451"
+    },
+    "birthday": "1983-20-10",
+    "ip": "124.127.88.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Matter good food her. Mouth case clearly majority father personal. Too decade attention.",
+        "bio": "Purpose condition audience. Occur interest too similar seven. Through rest force age information get paper think. Unit him name style able administration."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
