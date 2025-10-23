@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Lloyd",
+    "age": 60,
+    "address": {
+        "street": "Roberts Corners",
+        "city": "Lake Williamborough",
+        "state": "Louisiana",
+        "zip": "46565"
+    },
+    "contact": {
+        "phone": "001-300-474-8500x18515",
+        "servicePhone": "800417673"
+    },
+    "birthday": "1965-17-01",
+    "ip": "121.128.24.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Turn adult cultural size hundred against region. Debate minute suffer view them together.",
+        "bio": "Free weight record heavy form whole apply.\nChurch natural it evening bring whom step. Scene while writer as lead. Always glass past education home learn."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
