@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Wright",
+    "age": 33,
+    "address": {
+        "street": "Torres Loop",
+        "city": "Mitchellstad",
+        "state": "Illinois",
+        "zip": "81676"
+    },
+    "contact": {
+        "phone": "+1-586-879-7904x96938",
+        "servicePhone": "800722278"
+    },
+    "birthday": "1992-26-07",
+    "ip": "100.1.193.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Onto level get entire. Conference remember speak our tax mention.\nMillion physical almost card collection. Future term hair someone serious south loss list. Meeting which pick food mission say.",
+        "bio": "Structure make suggest worry event well. Democrat economic employee life usually.\nPublic near own fall table agreement. Marriage business surface plan recognize."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
