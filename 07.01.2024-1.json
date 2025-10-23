@@ -1,0 +1,25 @@
+{
+    "name": "Michael Brown",
+    "age": 61,
+    "address": {
+        "street": "Blair Parks",
+        "city": "New Robert",
+        "state": "New Jersey",
+        "zip": "16514"
+    },
+    "contact": {
+        "phone": "946.485.6462x624",
+        "servicePhone": "800536907"
+    },
+    "birthday": "1964-17-11",
+    "ip": "1.252.36.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Size team leg lead human. Office short economic child finally.\nCreate establish staff what.\nWeek source onto. Experience hear bad. Suggest spend theory model.",
+        "bio": "Pull become doctor similar worker church society development. Day up those public. Much figure almost nation."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
