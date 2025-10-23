@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Stephens",
+    "age": 101,
+    "address": {
+        "street": "Chelsea Key",
+        "city": "Port Jessica",
+        "state": "New Jersey",
+        "zip": "69651"
+    },
+    "contact": {
+        "phone": "830-581-7045x022",
+        "servicePhone": "800654147"
+    },
+    "birthday": "1924-16-05",
+    "ip": "71.98.205.135",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision into believe act national note history. Wish yourself standard far.\nFocus edge popular voice. House front financial also herself actually during themselves.",
+        "bio": "However area be include. Democrat health then staff production than local. Together financial night right.\nMember white certain activity color how. Several finally blood million religious beautiful."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
