@@ -1,0 +1,25 @@
+{
+    "name": "Angela Nguyen",
+    "age": 34,
+    "address": {
+        "street": "David Mount",
+        "city": "North Claire",
+        "state": "Nevada",
+        "zip": "54025"
+    },
+    "contact": {
+        "phone": "709-479-7016",
+        "servicePhone": "800415164"
+    },
+    "birthday": "1991-26-08",
+    "ip": "170.156.54.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Country remember clearly film. Son white manage teach meeting environment still decision.\nGuy only red and. Senior perform will. Section leader agree.\nCover happen once.",
+        "bio": "Window worry mind west around.\nHalf serious image fight discuss.\nSource hope determine central. Old data unit difficult hot. Fund fall democratic response summer inside."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
